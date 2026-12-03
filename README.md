@@ -16,7 +16,6 @@ A simple Python tool built with Biopython that fetches a DNA sequence from NCBI 
 - Python 3
 - Biopython
 - Matplotlib
-- NumPy
 - Jupyter Notebook
 
 ## Installation
@@ -29,10 +28,8 @@ pip install biopython matplotlib numpy jupyter
 
 1. Download or clone this repository.
 2. Open the notebook:
-   ```
-   jupyter notebook
-   ```
-3. Open `DNA seq.ipynb`.
+   `jupyter notebook`
+3. Open `DNA Seq Analyzer.ipynb`.
 4. In the last cell, replace `example@gmail.com` with your own email (NCBI requires this).
 5. Run all cells.
 6. When asked, enter an NCBI accession ID, for example `NM_000546` (human TP53 gene).
@@ -41,9 +38,7 @@ pip install biopython matplotlib numpy jupyter
 
 **Input:**
 
-```
-please enter: NM_000546
-```
+`Please Enter NCBI Accession ID: NM_000546`
 
 **Output:**
 
@@ -52,15 +47,14 @@ please enter: NM_000546
 - Complement and reverse complement
 - Nucleotide distribution plot
 
-<!-- Add a screenshot of your output here, for example: -->
-<!-- ![Nucleotide distribution](images/plot.png) -->
+![Nucleotide distribution](plot.png.jpeg) 
 
 ## Tools Used
 
 - Python
 - Biopython
 - Matplotlib
-- NumPy
+  
 
 ## Future Work
 
@@ -70,6 +64,4 @@ please enter: NM_000546
 ## Author
 
 Paniz Zare
-B.Sc. in Biotechnology
-GitHub: <your-github-link>
-Email: <your-email>
+GitHub: <https://github.com/panizzare⁠>
